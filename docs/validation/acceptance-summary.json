@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-27",
+  "hardware": "D457 in USB mode, S600 ARM64",
+  "os": "RDK OS 5.1 / Ubuntu 24.04",
+  "ros": "Jazzy",
+  "sdk": "2.59.1",
+  "ros_driver": "4.59.1",
+  "firmware": "5.17.3.10",
+  "usb_link_mbps": 5000,
+  "validation_seconds": 30,
+  "passed": true,
+  "parameters": 182,
+  "subscriber_rates_hz": {
+    "depth/color/points": 29.91,
+    "depth/image_rect_raw": 29.86,
+    "gyro/sample": 196.88,
+    "imu": 196.88,
+    "infra1/image_rect_raw": 29.86,
+    "infra2/image_rect_raw": 29.82,
+    "accel/sample": 102.12,
+    "aligned_depth_to_color/image_raw": 29.87,
+    "color/image_raw": 60.01
+  },
+  "limitations": [
+    "Short acceptance run; not a long-duration endurance benchmark.",
+    "IMU calibration unavailable; driver used defaults.",
+    "The whole S600 was not rebooted for this test.",
+    "Published installer scripts package the validated commands; a fresh-board reinstall has not been rerun."
+  ]
+}
